@@ -1,0 +1,3 @@
+class TodoRepository {
+  const TodoRepository();
+}

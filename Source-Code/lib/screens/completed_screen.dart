@@ -1,0 +1,3 @@
+class CompletedScreen {
+  const CompletedScreen();
+}

@@ -1,0 +1,3 @@
+class TaskEditorScreen {
+  const TaskEditorScreen();
+}
